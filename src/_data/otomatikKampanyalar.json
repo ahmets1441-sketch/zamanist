@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-04",
+  "guncelleme": "2026-12-05",
   "kampanyalar": [
     {
       "baslik": "Boyner indirimi",
@@ -10,12 +10,11 @@
       "kategori": "genel",
       "oran": "%50'ye varan",
       "ornekler": [
-        "Ayakkabı Yeni Sezon %50'ye Varan İndirim",
-        "GAP Dış giyimlerde %20 İndirim"
+        "Ayakkabı Yeni Sezon %50'ye Varan İndirim"
       ],
       "link": "https://www.boyner.com.tr/",
       "ilkGorulme": "2026-10-15",
-      "kontrol": "2026-12-04"
+      "kontrol": "2026-12-05"
     },
     {
       "baslik": "Beymen indirimi",
@@ -27,11 +26,12 @@
       "oran": "%40",
       "ornekler": [
         "Dış Giyim koleksiyonlarında %40 indirim",
-        "%30 indirim"
+        "Kozmetik Alışverişlerinde Sepette %25 indirim",
+        "Belif alışverişlerinde sepette %20 indirim"
       ],
       "link": "https://www.beymen.com/",
       "ilkGorulme": "2026-11-05",
-      "kontrol": "2026-12-04"
+      "kontrol": "2026-12-05"
     },
     {
       "baslik": "Vakko indirimi",
@@ -48,7 +48,7 @@
       ],
       "link": "https://www.vakko.com/",
       "ilkGorulme": "2026-11-27",
-      "kontrol": "2026-12-04"
+      "kontrol": "2026-12-05"
     },
     {
       "baslik": "Koton indirimi",
@@ -65,7 +65,7 @@
       ],
       "link": "https://www.koton.com/",
       "ilkGorulme": "2026-10-28",
-      "kontrol": "2026-12-04"
+      "kontrol": "2026-12-05"
     },
     {
       "baslik": "Ramsey indirimi",
@@ -81,7 +81,7 @@
       ],
       "link": "https://www.ramsey.com.tr/",
       "ilkGorulme": "2026-11-25",
-      "kontrol": "2026-12-04"
+      "kontrol": "2026-12-05"
     },
     {
       "baslik": "Kiğılı indirimi",
@@ -96,7 +96,7 @@
       ],
       "link": "https://www.kigili.com/",
       "ilkGorulme": "2026-10-28",
-      "kontrol": "2026-12-04"
+      "kontrol": "2026-12-05"
     },
     {
       "baslik": "Sarar indirimi",
@@ -113,7 +113,23 @@
       ],
       "link": "https://www.sarar.com/",
       "ilkGorulme": "2026-10-15",
-      "kontrol": "2026-12-04"
+      "kontrol": "2026-12-05"
+    },
+    {
+      "baslik": "Occasion indirimi",
+      "grup": "Occasion",
+      "markalar": [
+        "Occasion"
+      ],
+      "kategori": "genel",
+      "oran": "%20'ye varan",
+      "ornekler": [
+        "TL Sepette %20 İndirim",
+        "Düşük Fiyatı Sepette %20 İndirim"
+      ],
+      "link": "https://www.occasion.com.tr/son-firsat-urunleri/",
+      "ilkGorulme": "2026-12-05",
+      "kontrol": "2026-12-05"
     },
     {
       "baslik": "Columbia indirimi",
@@ -130,7 +146,7 @@
       ],
       "link": "https://www.columbia.com.tr/",
       "ilkGorulme": "2026-10-26",
-      "kontrol": "2026-12-04"
+      "kontrol": "2026-12-05"
     }
   ]
 }
