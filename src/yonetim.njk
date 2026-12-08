@@ -55,6 +55,14 @@ eleventyExcludeFromCollections: true
 .liste-sade li{padding:.55rem 0;border-bottom:1px solid var(--line);font-size:.92rem}
 .liste-sade li:last-child{border-bottom:0}
 .liste-sade .meta{color:var(--muted);font-size:.8rem}
+.grafik{margin:1.2rem 0 0;padding:1rem 1rem .6rem;border:1px solid var(--line);border-radius:12px;background:var(--kart)}
+.grafik figcaption{font:500 .85rem var(--govde);color:var(--muted);margin-bottom:.8rem}
+.sutunlar{display:flex;align-items:flex-end;gap:2px;height:140px;border-bottom:1px solid var(--line)}
+.sutunlar span{flex:1;display:flex;align-items:flex-end;height:100%;cursor:default}
+.sutunlar span i{display:block;width:100%;background:var(--altin-koyu);border-radius:4px 4px 0 0;min-height:2px}
+.sutunlar span:hover i,.sutunlar span:focus-visible i{opacity:.75}
+.eksen{display:flex;justify-content:space-between;font-size:.75rem;color:var(--muted);margin-top:.3rem}
+.liste-sade .sayi{float:right;font-variant-numeric:tabular-nums;color:var(--muted)}
 @media (prefers-reduced-motion:no-preference){.cubuk i{transition:width .35s ease}}
 </style>
 <div class="yon">
@@ -63,6 +71,7 @@ eleventyExcludeFromCollections: true
 <div id="yIcerik" hidden>
 <ul class="yon-nav">
   <li><a href="#genel">Genel</a></li>
+  <li><a href="#ziyaret">Ziyaretler</a></li>
   <li><a href="#instagram">Instagram</a></li>
   <li><a href="#postlar">Gönderiler</a></li>
   <li><a href="#icerik">İçerik</a></li>
@@ -73,6 +82,21 @@ eleventyExcludeFromCollections: true
   <h2 id="gBaslik">Genel bakış</h2>
   <p class="alt">Site ve Instagram'dan anlık özet.</p>
   <ul class="kpi" id="gKpi"></ul>
+</section>
+
+<section id="ziyaret" aria-labelledby="zBaslik">
+  <h2 id="zBaslik">Site ziyaretleri</h2>
+  <p class="alt">Tekil ziyaretçi: aynı kişi gün içinde kaç kez girerse girsin bir sayılır. Botlar sayılmaz, çerez kullanılmaz.</p>
+  <ul class="kpi" id="zKpi"></ul>
+  <figure class="grafik" id="zGrafik" hidden>
+    <figcaption>Son 30 gün, günlük tekil ziyaretçi</figcaption>
+    <div class="sutunlar" id="zSutun" role="img"></div>
+    <div class="eksen"><span id="zIlk"></span><span id="zSon"></span></div>
+  </figure>
+  <div class="iki-sutun" style="margin-top:1.4rem">
+    <div><h3>En çok ziyaret edilen sayfalar</h3><ul class="liste-sade" id="zSayfa"></ul></div>
+    <div><h3>Nereden geliyorlar</h3><ul class="liste-sade" id="zKaynak"></ul></div>
+  </div>
 </section>
 
 <section id="instagram" aria-labelledby="iBaslik">
@@ -137,10 +161,14 @@ let site = null, ig = null, postlar = [], sira = { alan: "tarih", artan: false }
 
 function genel() {
   const g = [];
+  if (ziyaret) {
+    const b = ziyaret.gunler.find((x) => x.gun === ziyaret.bugun);
+    g.push(kpi("Bugün tekil ziyaretçi", n(b ? b.tekil : 0)));
+  }
   if (ig && ig.hesap) g.push(kpi("Takipçi", n(ig.hesap.takipci)), kpi("Erişim (28 gün)", n(ig.son28.erisim)));
   if (site) {
     const bekleyen = site.iletisim.filter((m) => !m.yanitlandi).length;
-    g.push(kpi("Üye", n(site.uye)), kpi("Bülten", n(site.bulten.toplam), `${n(site.bulten.onayli)} onaylı`), kpi("Yanıt bekleyen mesaj", n(bekleyen)), kpi("Yorum", n(site.yorumlar.length), "son 100 içinde"));
+    g.push(kpi("Üye", n(site.uye)), kpi("Bülten", n(site.bulten.toplam), `${n(site.bulten.onayli)} onaylı`), kpi("Yanıt bekleyen mesaj", n(bekleyen)));
   }
   document.getElementById("gKpi").innerHTML = g.join("") || "<li>Veri yok.</li>";
 }
@@ -200,6 +228,38 @@ async function siteYukle() {
   return true;
 }
 
+let ziyaret = null;
+async function ziyaretYukle() {
+  const r = await fetch("/api/yonetim/ziyaret");
+  const j = await r.json().catch(() => ({}));
+  if (!r.ok) { document.getElementById("zKpi").innerHTML = `<li>${k(j.hata || "Yüklenemedi.")}</li>`; return; }
+  ziyaret = j;
+  const g = j.gunler, topla = (l, a) => l.reduce((s, x) => s + (x[a] || 0), 0);
+  const son = (n) => { const sinir = new Date(Date.parse(j.bugun) - (n - 1) * 864e5).toISOString().slice(0, 10); return g.filter((x) => x.gun >= sinir); };
+  const bugun = g.find((x) => x.gun === j.bugun) || { tekil: 0, goruntulenme: 0 };
+  document.getElementById("zKpi").innerHTML = [
+    kpi("Bugün tekil ziyaretçi", n(bugun.tekil), `${n(bugun.goruntulenme)} sayfa görüntüleme`),
+    kpi("Son 7 gün", n(topla(son(7), "tekil")), "günlük tekillerin toplamı"),
+    kpi("Son 30 gün", n(topla(g, "tekil")), "günlük tekillerin toplamı"),
+    kpi("Sayfa görüntüleme (30 gün)", n(topla(g, "goruntulenme"))),
+  ].join("");
+  // 30 columns, empty days included so gaps show as gaps.
+  const gunler = [...Array(30).keys()].map((i) => new Date(Date.parse(j.bugun) - (29 - i) * 864e5).toISOString().slice(0, 10));
+  const harita = Object.fromEntries(g.map((x) => [x.gun, x]));
+  const enCok = Math.max(1, ...g.map((x) => x.tekil));
+  const fmt = (d) => new Date(d + "T12:00:00").toLocaleDateString("tr-TR", { day: "numeric", month: "short" });
+  if (g.length) {
+    document.getElementById("zGrafik").hidden = false;
+    document.getElementById("zSutun").setAttribute("aria-label", `Son 30 günde günlük tekil ziyaretçi, en yüksek ${enCok}`);
+    document.getElementById("zSutun").innerHTML = gunler.map((d) => { const x = harita[d] || { tekil: 0, goruntulenme: 0 }; return `<span tabindex="0" title="${fmt(d)}: ${n(x.tekil)} tekil ziyaretçi, ${n(x.goruntulenme)} görüntüleme"><i style="height:${(x.tekil / enCok) * 100}%"></i></span>`; }).join("");
+    document.getElementById("zIlk").textContent = fmt(gunler[0]);
+    document.getElementById("zSon").textContent = fmt(gunler[29]);
+  }
+  document.getElementById("zSayfa").innerHTML = j.sayfalar.map((s) => `<li><a href="${k(s.yol)}">${k(s.yol)}</a><span class="sayi">${n(s.tekil)} kişi</span></li>`).join("") || "<li>Henüz veri yok. Sayaç bugün kuruldu.</li>";
+  document.getElementById("zKaynak").innerHTML = j.kaynaklar.map((s) => `<li>${k(s.kaynak)}<span class="sayi">${n(s.tekil)} kişi</span></li>`).join("") || "<li>Henüz dış kaynaktan gelen yok.</li>";
+  genel();
+}
+
 document.addEventListener("click", async (e) => {
   const s = e.target.closest(".siralama");
   if (s) { sira = { alan: s.dataset.alan, artan: sira.alan === s.dataset.alan ? !sira.artan : false }; return tablo(); }
@@ -215,6 +275,7 @@ document.addEventListener("click", async (e) => {
   if (!(await siteYukle())) return;
   document.getElementById("yDurum").hidden = true;
   document.getElementById("yIcerik").hidden = false;
+  ziyaretYukle();
   instagram();
 })();
 </script>

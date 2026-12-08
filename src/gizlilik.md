@@ -20,6 +20,8 @@ Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) 10. maddesi 
 - **Bülten:** Bültene abone olursanız e-posta adresiniz ve onay tarihiniz.
 - **İletişim formu:** Formda yazdığınız ad, e-posta adresi ve mesaj.
 
+- **Ziyaret istatistiği:** Hangi sayfanın görüntülendiği, sizi siteye yönlendiren sitenin adı ve her gün değişen, geri çevrilemez bir ziyaretçi özeti. IP adresiniz kaydedilmez, çerez kullanılmaz; özet her gün değiştiği için farklı günlerdeki ziyaretleriniz birbirine bağlanamaz.
+
 Şifre, telefon numarası, adres veya ödeme bilgisi toplamıyoruz.
 
 ## Neden işliyoruz?

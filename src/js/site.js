@@ -63,3 +63,11 @@
     goster.forEach((g) => izle.observe(g));
   } else goster.forEach((g) => g.classList.add("gorundu"));
 })();
+
+// Cookieless visit count (see /api/ziyaret): path and referrer only, once per page load.
+(() => {
+  if (navigator.webdriver || location.pathname.startsWith("/yonetim")) return;
+  const veri = JSON.stringify({ yol: location.pathname, ref: document.referrer });
+  if (!(navigator.sendBeacon && navigator.sendBeacon("/api/ziyaret", new Blob([veri], { type: "application/json" }))))
+    fetch("/api/ziyaret", { method: "POST", body: veri, headers: { "Content-Type": "application/json" }, keepalive: true }).catch(() => {});
+})();
