@@ -36,4 +36,4 @@ Beyaz kadran üzerinde siyah alt kadranlar. Görünümü pandayı andırdığı 
 - **Ofis:** lacivert blazer, açık mavi gömlek, gri pantolon.
 - **Akşam:** koyu lacivert takım. Kronograf resmi bir saat değil ama kravatsız bir akşam yemeğinde rahatça taşınır.
 
-Kombin örnekleri için [Lacivert blazer, polo yaka ve fular](/kombinlerim/lacivert-blazer-polo/) yazısına bakabilirsin.
+Kombin örnekleri için [basiclink.](/basiclink/) sayfasına bakabilirsin.
