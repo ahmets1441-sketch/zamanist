@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-11-18",
+  "guncelleme": "2026-12-07",
   "kampanyalar": [
     {
       "baslik": "Boyner indirimi",
@@ -8,15 +8,13 @@
         "Boyner"
       ],
       "kategori": "genel",
-      "oran": "%70'e varan",
+      "oran": "%50'ye varan",
       "ornekler": [
-        "Defacto Sepette %70'e Varan İndirim",
-        "Discovery Expedition %70'e Varan İndirim",
-        "Shade %65'e Varan İndirim"
+        "Ayakkabı Yeni Sezon %50'ye Varan İndirim"
       ],
       "link": "https://www.boyner.com.tr/",
       "ilkGorulme": "2026-10-15",
-      "kontrol": "2026-11-17"
+      "kontrol": "2026-12-07"
     },
     {
       "baslik": "Beymen indirimi",
@@ -25,15 +23,13 @@
         "Beymen"
       ],
       "kategori": "giyim",
-      "oran": "%35",
+      "oran": "%20",
       "ornekler": [
-        "Dış Giyim koleksiyonlarında %35 indirim",
-        "TEKNOLOJİ Seçili ürünlerde %25'e varan indirim",
-        "Kozmetik Alışverişlerinde Sepette %20 indirim"
+        "Belif alışverişlerinde sepette %20 indirim"
       ],
       "link": "https://www.beymen.com/",
       "ilkGorulme": "2026-11-05",
-      "kontrol": "2026-11-18"
+      "kontrol": "2026-12-07"
     },
     {
       "baslik": "Vakko indirimi",
@@ -42,13 +38,15 @@
         "Vakko"
       ],
       "kategori": "giyim",
-      "oran": "%30",
+      "oran": "%40'a varan",
       "ornekler": [
-        "KIŞ SEZONU ÜRÜNLERİNDE %30 İNDİRİM"
+        "Eldiven YILBAŞI KATALOĞU %40'A VARAN İNDİRİM",
+        "EYEWEAR YILBAŞI KATALOĞU %40'A VARAN İNDİRİM",
+        "Ayakkabı Çanta Monogram %40'A VARAN İNDİRİM"
       ],
       "link": "https://www.vakko.com/",
-      "ilkGorulme": "2026-11-12",
-      "kontrol": "2026-11-18"
+      "ilkGorulme": "2026-11-27",
+      "kontrol": "2026-12-07"
     },
     {
       "baslik": "Koton indirimi",
@@ -65,7 +63,24 @@
       ],
       "link": "https://www.koton.com/",
       "ilkGorulme": "2026-10-28",
-      "kontrol": "2026-11-18"
+      "kontrol": "2026-12-07"
+    },
+    {
+      "baslik": "Ramsey indirimi",
+      "grup": "Ramsey",
+      "markalar": [
+        "Ramsey"
+      ],
+      "kategori": "giyim",
+      "oran": "%40",
+      "ornekler": [
+        "Ürüne %40 İndirim",
+        "Ürüne Net %40 İndirim",
+        "Ürüne %20 İndirim"
+      ],
+      "link": "https://www.ramsey.com.tr/",
+      "ilkGorulme": "2026-11-25",
+      "kontrol": "2026-12-07"
     },
     {
       "baslik": "Kiğılı indirimi",
@@ -76,11 +91,11 @@
       "kategori": "giyim",
       "oran": "%25",
       "ornekler": [
-        "Taksit İmkanı Sepette %25 İndirim"
+        "Kargo Ücretsiz Sepette %25 İndirim"
       ],
       "link": "https://www.kigili.com/",
       "ilkGorulme": "2026-10-28",
-      "kontrol": "2026-11-18"
+      "kontrol": "2026-12-07"
     },
     {
       "baslik": "Sarar indirimi",
@@ -97,7 +112,7 @@
       ],
       "link": "https://www.sarar.com/",
       "ilkGorulme": "2026-10-15",
-      "kontrol": "2026-11-18"
+      "kontrol": "2026-12-07"
     },
     {
       "baslik": "Occasion indirimi",
@@ -106,15 +121,14 @@
         "Occasion"
       ],
       "kategori": "genel",
-      "oran": "%55'e varan",
+      "oran": "%20'ye varan",
       "ornekler": [
-        "TL Sepette %55 İndirim",
-        "TL Sepette %45 İndirim",
-        "Düşük Fiyatı Sepette %40 İndirim"
+        "TL Sepette %20 İndirim",
+        "Düşük Fiyatı Sepette %20 İndirim"
       ],
       "link": "https://www.occasion.com.tr/son-firsat-urunleri/",
-      "ilkGorulme": "2026-11-03",
-      "kontrol": "2026-11-18"
+      "ilkGorulme": "2026-12-05",
+      "kontrol": "2026-12-07"
     },
     {
       "baslik": "Columbia indirimi",
@@ -123,13 +137,15 @@
         "Columbia"
       ],
       "kategori": "giyim",
-      "oran": "%60'a varan",
+      "oran": "%60",
       "ornekler": [
-        "Koleksiyonu Outlet ürünlerde %60'a Varan İndirim"
+        "Outlet ürünlerde %60 İndirim",
+        "Shop Sezon Ürünlerinde %20'ye Varan İndirim",
+        "Outdoor Rehberi Sepette %20'ye Varan İndirim"
       ],
       "link": "https://www.columbia.com.tr/",
       "ilkGorulme": "2026-10-26",
-      "kontrol": "2026-11-18"
+      "kontrol": "2026-12-07"
     }
   ]
 }
