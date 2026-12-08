@@ -5,34 +5,216 @@ permalink: /yonetim/
 gizli: true
 eleventyExcludeFromCollections: true
 ---
+{#- Admin dashboard. Instagram and site numbers come from admin-only APIs (/api/yonetim/*);
+    the content block is built from public site data at build time. -#}
+{%- set sonKontrol = "" %}
+{%- for i in indirimler.indirimler %}{% if i.kontrol > sonKontrol %}{% set sonKontrol = i.kontrol %}{% endif %}{% endfor %}
+{%- set basiclinkPostlar = collections.basiclink | reverse %}
 <meta name="robots" content="noindex">
-<h1>Yönetim</h1>
+<style>
+.yon{--kpi-min:150px}
+.yon-ust{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:flex-end;justify-content:space-between;margin-bottom:1rem}
+.yon-ust h1,.yon-ust h2{margin:0}
+.yon-nav{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 1.8rem;list-style:none;position:sticky;top:0;background:var(--bg);padding:.6rem 0;z-index:2;border-bottom:1px solid var(--line)}
+.yon-nav a{display:block;padding:.45rem .9rem;border:1px solid var(--line);border-radius:999px;font:500 .9rem var(--govde);color:var(--fg);text-decoration:none}
+.yon-nav a:hover,.yon-nav a:focus-visible{border-color:var(--accent);color:var(--accent)}
+.yon section{margin:0 0 2.8rem;scroll-margin-top:4.5rem}
+.yon h2{font-size:1.35rem}
+.yon .alt{color:var(--muted);font-size:.9rem;margin:.25rem 0 1rem}
+.kpi{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--kpi-min),1fr));gap:.8rem;margin:0;padding:0;list-style:none}
+.kpi li{background:var(--kart);border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem}
+.kpi .ad{display:block;font:500 .8rem var(--govde);color:var(--muted)}
+.kpi .deger{display:block;font:600 1.7rem/1.2 var(--govde);color:var(--baslik-renk);margin-top:.3rem;font-variant-numeric:tabular-nums}
+.kpi .not{display:block;font-size:.78rem;color:var(--muted);margin-top:.2rem}
+.tablo-kap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--kart)}
+.yon table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}
+.yon caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.yon th,.yon td{padding:.6rem .7rem;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.yon th{font:600 .72rem var(--govde);color:var(--muted);text-transform:uppercase;letter-spacing:.04em;background:var(--kart)}
+.yon th:first-child,.yon td:first-child{text-align:left}
+.yon tbody tr:last-child td{border-bottom:0}
+.yon tbody tr:hover{background:var(--alan)}
+.post{display:flex;align-items:center;gap:.6rem;min-width:240px;white-space:normal}
+.post img{width:40px;height:50px;object-fit:cover;border-radius:6px;flex:none;background:var(--alan)}
+.post span{display:block;font-size:.78rem;color:var(--muted);margin-top:.1rem}
+.post a{color:var(--fg);text-decoration:none;font-weight:500;line-height:1.3}
+.post a:hover{color:var(--accent)}
+.cubuk{display:flex;align-items:center;gap:.5rem;justify-content:flex-end;min-width:150px;padding:.3rem 0}
+.cubuk i{display:block;height:8px;border-radius:0 4px 4px 0;background:var(--altin-koyu);min-width:2px}
+.cubuk b{font-weight:500;min-width:3.5ch}
+.siralama{background:none;border:0;padding:.2rem 0;font:inherit;color:inherit;cursor:pointer;text-transform:inherit;letter-spacing:inherit}
+.siralama:hover{color:var(--accent)}
+.siralama[aria-sort=descending]::after{content:" ↓"}
+.siralama[aria-sort=ascending]::after{content:" ↑"}
+.yon-dugme{border:1px solid var(--line);background:var(--kart);color:var(--fg);border-radius:999px;padding:.45rem 1rem;font:500 .85rem var(--govde);cursor:pointer}
+.yon-dugme:hover{border-color:var(--accent);color:var(--accent)}
+.yon-dugme[disabled]{opacity:.5;cursor:wait}
+.uyari{border:1px solid var(--line);border-left:3px solid var(--altin);border-radius:8px;padding:.8rem 1rem;background:var(--alan);font-size:.9rem;margin-bottom:1rem}
+.iki-sutun{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.4rem}
+.liste-sade{margin:0;padding:0;list-style:none}
+.liste-sade li{padding:.55rem 0;border-bottom:1px solid var(--line);font-size:.92rem}
+.liste-sade li:last-child{border-bottom:0}
+.liste-sade .meta{color:var(--muted);font-size:.8rem}
+@media (prefers-reduced-motion:no-preference){.cubuk i{transition:width .35s ease}}
+</style>
+<div class="yon">
+<div class="yon-ust"><h1>Yönetim</h1></div>
 <p class="meta" id="yDurum">Yükleniyor…</p>
 <div id="yIcerik" hidden>
-  <p id="yBulten"></p>
-  <h2>Son yorumlar</h2>
-  <ul class="yorum-liste" id="yYorumlar"></ul>
-  <h2>İletişim mesajları</h2>
-  <ul class="yorum-liste" id="yMesajlar"></ul>
+<ul class="yon-nav">
+  <li><a href="#genel">Genel</a></li>
+  <li><a href="#instagram">Instagram</a></li>
+  <li><a href="#postlar">Gönderiler</a></li>
+  <li><a href="#icerik">İçerik</a></li>
+  <li><a href="#yorumlar">Yorumlar ve mesajlar</a></li>
+</ul>
+
+<section id="genel" aria-labelledby="gBaslik">
+  <h2 id="gBaslik">Genel bakış</h2>
+  <p class="alt">Site ve Instagram'dan anlık özet.</p>
+  <ul class="kpi" id="gKpi"></ul>
+</section>
+
+<section id="instagram" aria-labelledby="iBaslik">
+  <div class="yon-ust">
+    <div><h2 id="iBaslik">Instagram</h2><p class="alt" id="iAlt">Son 28 gün</p></div>
+    <button class="yon-dugme" id="iYenile" type="button">Yenile</button>
+  </div>
+  <div id="iKapali" class="uyari" hidden></div>
+  <ul class="kpi" id="iKpi"></ul>
+</section>
+
+<section id="postlar" aria-labelledby="pBaslik">
+  <h2 id="pBaslik">Son gönderiler</h2>
+  <p class="alt">Sütun başlığına tıklayıp sırala. Çubuk, izlenmeyi gönderiler arasında karşılaştırır.</p>
+  <div class="tablo-kap"><table>
+    <caption>Son 12 Instagram gönderisinin istatistikleri</caption>
+    <thead><tr>
+      <th scope="col"><button class="siralama" data-alan="tarih" aria-sort="descending">Gönderi</button></th>
+      <th scope="col"><button class="siralama" data-alan="izlenme">İzlenme</button></th>
+      <th scope="col"><button class="siralama" data-alan="erisim">Erişim</button></th>
+      <th scope="col"><button class="siralama" data-alan="begeni">Beğeni</button></th>
+      <th scope="col"><button class="siralama" data-alan="yorum">Yorum</button></th>
+      <th scope="col"><button class="siralama" data-alan="kaydet">Kaydetme</button></th>
+      <th scope="col"><button class="siralama" data-alan="paylas">Paylaşım</button></th>
+      <th scope="col"><button class="siralama" data-alan="ortIzleme">Ort. izleme</button></th>
+    </tr></thead>
+    <tbody id="pGovde"><tr><td colspan="8">Yükleniyor…</td></tr></tbody>
+  </table></div>
+</section>
+
+<section id="icerik" aria-labelledby="cBaslik">
+  <h2 id="cBaslik">İçerik</h2>
+  <p class="alt">Sitedeki basiclink sayfaları ve indirim takvimi, son derleme itibarıyla.</p>
+  <ul class="kpi">
+    <li><span class="ad">basiclink sayfası</span><span class="deger">{{ basiclinkPostlar.length }}</span></li>
+    <li><span class="ad">İndirim kaydı</span><span class="deger">{{ indirimler.indirimler.length }}</span></li>
+    <li><span class="ad">İndirimlerde son kontrol</span><span class="deger" style="font-size:1.25rem">{{ sonKontrol }}</span><span class="not">Ajan her sabah 10:00'da günceller</span></li>
+  </ul>
+  <h3 style="margin-top:1.4rem">Son basiclink sayfaları</h3>
+  <ul class="liste-sade">
+  {%- for p in basiclinkPostlar | head(6) %}
+    <li><a href="{{ p.url }}">{{ p.data.title }}</a> <span class="meta">· {{ p.date | tarih }}</span></li>
+  {%- endfor %}
+  </ul>
+</section>
+
+<section id="yorumlar" aria-labelledby="yBaslik">
+  <h2 id="yBaslik">Yorumlar ve mesajlar</h2>
+  <div class="iki-sutun">
+    <div><h3>Son yorumlar</h3><ul class="yorum-liste" id="yYorumlar"></ul></div>
+    <div><h3>İletişim mesajları</h3><ul class="yorum-liste" id="yMesajlar"></ul></div>
+  </div>
+</section>
+</div>
 </div>
 <script>
 const k = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const t = (s) => new Date(s * 1000).toLocaleString("tr-TR");
-async function yukle() {
+const n = (v) => v == null ? "–" : Number(v).toLocaleString("tr-TR");
+const kpi = (ad, deger, not = "") => `<li><span class="ad">${k(ad)}</span><span class="deger">${deger}</span>${not ? `<span class="not">${k(not)}</span>` : ""}</li>`;
+let site = null, ig = null, postlar = [], sira = { alan: "tarih", artan: false };
+
+function genel() {
+  const g = [];
+  if (ig && ig.hesap) g.push(kpi("Takipçi", n(ig.hesap.takipci)), kpi("Erişim (28 gün)", n(ig.son28.erisim)));
+  if (site) {
+    const bekleyen = site.iletisim.filter((m) => !m.yanitlandi).length;
+    g.push(kpi("Üye", n(site.uye)), kpi("Bülten", n(site.bulten.toplam), `${n(site.bulten.onayli)} onaylı`), kpi("Yanıt bekleyen mesaj", n(bekleyen)), kpi("Yorum", n(site.yorumlar.length), "son 100 içinde"));
+  }
+  document.getElementById("gKpi").innerHTML = g.join("") || "<li>Veri yok.</li>";
+}
+
+function tablo() {
+  const a = sira.alan;
+  const liste = [...postlar].sort((x, y) => {
+    const p = a === "tarih" ? Date.parse(x.tarih) - Date.parse(y.tarih) : (x[a] ?? -1) - (y[a] ?? -1);
+    return sira.artan ? p : -p;
+  });
+  const enCok = Math.max(1, ...postlar.map((p) => p.izlenme || 0));
+  document.querySelectorAll(".siralama").forEach((b) => b.dataset.alan === a ? b.setAttribute("aria-sort", sira.artan ? "ascending" : "descending") : b.removeAttribute("aria-sort"));
+  document.getElementById("pGovde").innerHTML = liste.map((p) => `<tr>
+    <td><div class="post">${p.gorsel ? `<img src="${k(p.gorsel)}" alt="" loading="lazy">` : ""}<div><a href="${k(p.link)}" target="_blank" rel="noopener">${k(p.baslik || "(açıklamasız)")}</a><span>${k(p.tur)} · ${new Date(p.tarih).toLocaleDateString("tr-TR")}</span></div></div></td>
+    <td><div class="cubuk" title="${n(p.izlenme)} izlenme"><i style="width:${Math.round(((p.izlenme || 0) / enCok) * 90)}px"></i><b>${n(p.izlenme)}</b></div></td>
+    <td>${n(p.erisim)}</td><td>${n(p.begeni)}</td><td>${n(p.yorum)}</td><td>${n(p.kaydet)}</td><td>${n(p.paylas)}</td>
+    <td>${p.ortIzleme == null ? "–" : p.ortIzleme.toLocaleString("tr-TR") + " sn"}</td></tr>`).join("") || '<tr><td colspan="8">Gönderi yok.</td></tr>';
+}
+
+async function instagram(yenile = false) {
+  const btn = document.getElementById("iYenile");
+  btn.disabled = true;
+  const r = await fetch("/api/yonetim/instagram" + (yenile ? "?yenile=1" : ""));
+  ig = await r.json().catch(() => ({ hata: "Yüklenemedi." }));
+  btn.disabled = false;
+  const kapali = document.getElementById("iKapali");
+  if (!r.ok) {
+    kapali.hidden = false;
+    kapali.textContent = ig.hata || "Instagram verisi alınamadı.";
+    document.getElementById("iKpi").innerHTML = "";
+    document.getElementById("pGovde").innerHTML = '<tr><td colspan="8">Instagram bağlantısı yok.</td></tr>';
+    return genel();
+  }
+  kapali.hidden = true;
+  const s = ig.son28, h = ig.hesap;
+  document.getElementById("iAlt").textContent = `Son 28 gün · @${h.kullanici} · ${new Date(ig.alindi).toLocaleString("tr-TR")} itibarıyla`;
+  document.getElementById("iKpi").innerHTML = [
+    kpi("Takipçi", n(h.takipci), `${n(h.gonderi)} gönderi`), kpi("Erişim", n(s.erisim), "tekil hesap"), kpi("Görüntülenme", n(s.izlenme)),
+    kpi("Profil ziyareti", n(s.profil)), kpi("Etkileşim", n(s.etkilesim), `${n(s.etkilesen)} hesap`), kpi("Bağlantı tıklaması", n(s.siteTik), "profildeki link"),
+  ].join("");
+  postlar = ig.postlar;
+  tablo();
+  genel();
+}
+
+async function siteYukle() {
   const r = await fetch("/api/yonetim/ozet");
   const j = await r.json().catch(() => ({}));
-  if (!r.ok) { document.getElementById("yDurum").innerHTML = r.status === 403 ? 'Bu sayfa için yönetici hesabıyla <a href="/uyelik/">giriş yapın</a>.' : "Yüklenemedi."; return; }
-  document.getElementById("yDurum").hidden = true;
-  document.getElementById("yIcerik").hidden = false;
-  document.getElementById("yBulten").textContent = `Bülten: ${j.bulten.toplam} kayıt (${j.bulten.onayli} onaylı).`;
+  if (!r.ok) {
+    document.getElementById("yDurum").innerHTML = r.status === 403 ? 'Bu sayfa için yönetici hesabıyla <a href="/uyelik/">giriş yapın</a>.' : k(j.hata || "Yüklenemedi.");
+    return false;
+  }
+  site = j;
   document.getElementById("yYorumlar").innerHTML = j.yorumlar.map((y) => `<li><strong>${k(y.ad)}</strong> <span class="meta">${k(y.eposta)} · ${t(y.tarih)} · <a href="${k(y.sayfa)}">${k(y.sayfa)}</a></span><p>${k(y.metin)}</p><button class="takip" data-islem="yorumSil" data-id="${y.id}">Sil</button></li>`).join("") || "<li>Yorum yok.</li>";
   document.getElementById("yMesajlar").innerHTML = j.iletisim.map((m) => `<li><strong>${k(m.konu)}</strong> · ${k(m.ad)} <a href="mailto:${k(m.eposta)}">${k(m.eposta)}</a> <span class="meta">${t(m.tarih)}${m.yanitlandi ? " · yanıtlandı" : ""}</span><p>${k(m.mesaj)}</p>${m.yanitlandi ? "" : `<button class="takip" data-islem="mesajYanitlandi" data-id="${m.id}">Yanıtlandı</button> `}<button class="takip" data-islem="mesajSil" data-id="${m.id}">Sil</button></li>`).join("") || "<li>Mesaj yok.</li>";
+  genel();
+  return true;
 }
+
 document.addEventListener("click", async (e) => {
-  const b = e.target.closest("[data-islem]"); if (!b) return;
+  const s = e.target.closest(".siralama");
+  if (s) { sira = { alan: s.dataset.alan, artan: sira.alan === s.dataset.alan ? !sira.artan : false }; return tablo(); }
+  if (e.target.id === "iYenile") return instagram(true);
+  const b = e.target.closest("[data-islem]");
+  if (!b) return;
   if (b.dataset.islem.endsWith("Sil") && !confirm("Silinsin mi? Geri alınamaz.")) return;
   await fetch("/api/yonetim/islem", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ islem: b.dataset.islem, id: Number(b.dataset.id) }) });
-  yukle();
+  siteYukle();
 });
-yukle();
+
+(async () => {
+  if (!(await siteYukle())) return;
+  document.getElementById("yDurum").hidden = true;
+  document.getElementById("yIcerik").hidden = false;
+  instagram();
+})();
 </script>
