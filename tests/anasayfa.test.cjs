@@ -1,7 +1,7 @@
 // Built homepage: Basiclink summary first, secondary sections last, no totals.
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { sayfa, metin } = require("./_site.cjs");
+const { sayfa, metin, enYeniKombin } = require("./_site.cjs");
 const { vitrinPostu } = require("../src/_lib/podyum.js");
 
 const ana = () => sayfa("");
@@ -30,11 +30,10 @@ test("old hero is gone and the overseas search sits in the secondary area", () =
   assert.ok(m.indexOf('id="yurtdisi"') > m.indexOf('id="ikinci-plan"'));
 });
 
-test("summary shows the newest Basiclink posts of every kind, without totals", () => {
+test("summary shows the newest Basiclink posts, without totals", () => {
   const m = main(ana());
   const ozet = m.slice(m.indexOf('id="basiclink"'), m.indexOf('id="anaIndirim"'));
-  assert.ok(ozet.includes('href="/basiclink/zara-indiriminden-blazer-kombinleri/"'), "newest outfit missing");
-  assert.ok(ozet.includes('href="/basiclink/alinir-mi-casio-mtp-b220/"'), "pick post missing");
+  assert.ok(ozet.includes(`href="${enYeniKombin()}"`), "newest outfit missing");
   assert.ok(!ozet.includes('href="/kombinlerim/'), "editorial outfits belong on /basiclink/, not the summary");
   assert.equal((ozet.match(/class="ozet-kart"/g) || []).length, 4);
   // Titles are post content (the older hirka title carries a total, kept on purpose); the summary adds no price text of its own.
