@@ -275,15 +275,32 @@
         "Sarar"
       ],
       "kategori": "giyim",
-      "baslangic": "2026-12-10",
-      "bitis": "",
+      "baslangic": "2026-08-01",
+      "bitis": "2026-12-31",
       "durum": "duyuruldu",
       "oran": "%30",
       "kanal": "online",
-      "kaynak": "https://www.sarar.com/",
+      "kaynak": "https://www.sarar.com/kampanyalar",
       "link": "https://www.sarar.com/",
-      "kontrol": "2026-12-10",
-      "not": "sarar.com ana sayfasında '2026 Seçili Erkek Ürünlerinde %30 İndirim' ile Robin Yayla ürünlerinde %50 görünüyor; başlangıç ve bitiş tarihi sayfada yazmıyor, başlangıç bugünkü kontrol tarihidir."
+      "kontrol": "2026-12-11",
+      "not": "sarar.com kampanya sayfasına göre 1 Ağustos-31 Aralık 2026, yalnızca belirtilen erkek ürünlerinde; seçili ceket ve ayakkabıda da %30 (1 Temmuz-31 Aralık). Çoğu kampanya diğerleriyle birleşmez, stokla sınırlı."
+    },
+    {
+      "baslik": "Kiğılı sepette %25 indirim",
+      "grup": "Kiğılı",
+      "markalar": [
+        "Kiğılı"
+      ],
+      "kategori": "giyim",
+      "baslangic": "2026-10-27",
+      "bitis": "2027-01-04",
+      "durum": "duyuruldu",
+      "oran": "Sepette %25",
+      "kanal": "yalnızca online",
+      "kaynak": "https://www.kigili.com/pages/kampanya-bilgilendirme",
+      "link": "https://www.kigili.com/",
+      "kontrol": "2026-12-11",
+      "not": "Seçili yeni sezon ürünlerinde; 4.000 TL alışverişe ek 1.000 TL, 10.000 TL'ye 2.500 TL indirim var. Diğer kampanya ve kodlarla birleşmez. Ayrıca seçili ürünlerde sepette ekstra %30 (7 Eylül-4 Ocak) ve 2'li polo tişört seti 699 TL."
     }
   ]
 }
