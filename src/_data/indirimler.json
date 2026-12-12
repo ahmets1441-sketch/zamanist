@@ -205,14 +205,14 @@
         "Oysho"
       ],
       "kategori": "giyim",
-      "baslangic": "2027-01-05",
+      "baslangic": "2027-01-04",
       "bitis": "",
       "durum": "tahmini",
       "oran": "%50'ye varan",
       "kanal": "önce online, ertesi gün mağaza",
       "kaynak": "https://www.milligazete.com.tr/zara-aralik-indirimi-hangi-gun-2027-kis-sezonu-online-ve-magaza-kampanyalari",
-      "not": "Kesin tarih henüz açıklanmadı; Milli Gazete (4 Aralık) geçmiş kampanyalara bakarak 25 Aralık-7 Ocak arasını tahmin ediyor. Daha önce haberlere göre 2024'te 4 Ocak'ta, 2025'te 6 Ocak'ta (online) başlamıştı. Tarih açıklanınca güncellenecek. 9 Aralık'ta yeniden bakıldı: resmi duyuru yok.",
-      "kontrol": "2026-12-10"
+      "not": "Kesin tarih henüz açıklanmadı; Milli Gazete (4 Aralık) geçmiş kampanyalara bakarak 25 Aralık-7 Ocak arasını tahmin ediyor. Daha önce haberlere göre 2024'te 4 Ocak'ta, 2025'te 6 Ocak'ta (online) başlamıştı. Tarih açıklanınca güncellenecek. Yeni İzmir'in 7 Aralık haberi online 4 Ocak, mağaza 5 Ocak yazıyor (%30-%70); kaynak 'Haber Merkezi', marka açıklaması yok. 12 Aralık'ta yeniden bakıldı: resmi duyuru yok.",
+      "kontrol": "2026-12-12"
     },
     {
       "baslik": "Inditex yaz indirimi 2026",
@@ -248,8 +248,8 @@
       "kanal": "online",
       "kaynak": "https://www.dha.com.tr/ekonomi/hepsiburadada-online-yilbasi-pazari-acildi-2779453",
       "link": "https://www.hepsiburada.com/",
-      "kontrol": "2026-12-09",
-      "not": "2026 için henüz duyuru yok. Geçmiş yıllar: 2024'te 16-22 Aralık (Para Dergi), 2025'te 17 Aralık'ta açıldı (DHA; giyimde %40 net, sepette %70'e varan ve ayakkabıda sepette %50 net duyurulmuştu). Tarih ve oranlar bu yılın duyurusuyla güncellenecek."
+      "kontrol": "2026-12-12",
+      "not": "2026 için 12 Aralık itibarıyla resmi duyuru bulunamadı. Geçmiş yıllar: 2024'te 16-22 Aralık (Para Dergi), 2025'te 17 Aralık'ta açıldı (DHA; giyimde %40 net, sepette %70'e varan ve ayakkabıda sepette %50 net duyurulmuştu). Tarih ve oranlar bu yılın duyurusuyla güncellenecek."
     },
     {
       "baslik": "Mavi Sonbahar-Kış sezon indirimi (ikinci dönem)",
@@ -282,7 +282,7 @@
       "kanal": "online",
       "kaynak": "https://www.sarar.com/kampanyalar",
       "link": "https://www.sarar.com/",
-      "kontrol": "2026-12-11",
+      "kontrol": "2026-12-12",
       "not": "sarar.com kampanya sayfasına göre 1 Ağustos-31 Aralık 2026, yalnızca belirtilen erkek ürünlerinde; seçili ceket ve ayakkabıda da %30 (1 Temmuz-31 Aralık). Çoğu kampanya diğerleriyle birleşmez, stokla sınırlı."
     },
     {
@@ -299,7 +299,7 @@
       "kanal": "yalnızca online",
       "kaynak": "https://www.kigili.com/pages/kampanya-bilgilendirme",
       "link": "https://www.kigili.com/",
-      "kontrol": "2026-12-11",
+      "kontrol": "2026-12-12",
       "not": "Seçili yeni sezon ürünlerinde; 4.000 TL alışverişe ek 1.000 TL, 10.000 TL'ye 2.500 TL indirim var. Diğer kampanya ve kodlarla birleşmez. Ayrıca seçili ürünlerde sepette ekstra %30 (7 Eylül-4 Ocak) ve 2'li polo tişört seti 699 TL."
     }
   ]
