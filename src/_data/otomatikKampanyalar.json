@@ -49,6 +49,22 @@
       "kontrol": "2026-12-16"
     },
     {
+      "baslik": "LC Waikiki indirimi",
+      "grup": "LC Waikiki",
+      "markalar": [
+        "LC Waikiki"
+      ],
+      "kategori": "giyim",
+      "oran": "%50",
+      "ornekler": [
+        ". ÜRÜNE %50 İNDİRİM",
+        "ÇORAP SEPETTE %20 İNDİRİM"
+      ],
+      "link": "https://www.lcw.com/",
+      "ilkGorulme": "2026-12-16",
+      "kontrol": "2026-12-16"
+    },
+    {
       "baslik": "Ramsey indirimi",
       "grup": "Ramsey",
       "markalar": [
@@ -66,6 +82,21 @@
       "kontrol": "2026-12-16"
     },
     {
+      "baslik": "Kiğılı indirimi",
+      "grup": "Kiğılı",
+      "markalar": [
+        "Kiğılı"
+      ],
+      "kategori": "giyim",
+      "oran": "%25",
+      "ornekler": [
+        "Taksit İmkanı Sepette %25 İndirim"
+      ],
+      "link": "https://www.kigili.com/",
+      "ilkGorulme": "2026-12-16",
+      "kontrol": "2026-12-16"
+    },
+    {
       "baslik": "Sarar indirimi",
       "grup": "Sarar",
       "markalar": [
@@ -74,9 +105,9 @@
       "kategori": "giyim",
       "oran": "%50",
       "ornekler": [
+        ". Üründe %50 İndirim",
         "Robin Yayla Ürünlerinde %50 İndirim",
-        "Seçili Erkek Ürünlerinde %30 İndirim",
-        "Ceket Ayakkabı Ürünlerinde %30 İndirim"
+        "Seçili Erkek Ürünlerinde %30 İndirim"
       ],
       "link": "https://www.sarar.com/",
       "ilkGorulme": "2026-10-15",
@@ -89,11 +120,11 @@
         "Occasion"
       ],
       "kategori": "genel",
-      "oran": "%40'a varan",
+      "oran": "%50'ye varan",
       "ornekler": [
+        "TL Sepette %50 İndirim",
         "Sepette %40 İndirim",
-        "TL Sepette %40 İndirim",
-        "Düşük Fiyatı Sepette %40 İndirim"
+        "TL Sepette %40 İndirim"
       ],
       "link": "https://www.occasion.com.tr/son-firsat-urunleri/",
       "ilkGorulme": "2026-12-05",
