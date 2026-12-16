@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-14",
+  "guncelleme": "2026-12-16",
   "kampanyalar": [
     {
       "baslik": "Boyner indirimi",
@@ -10,12 +10,11 @@
       "kategori": "genel",
       "oran": "%50'ye varan",
       "ornekler": [
-        "Giyim Yeni Sezon %50'ye Varan İndirim",
-        "Hotiç'te sepette net %50 indirim"
+        "Giyim Yeni Sezon %50'ye Varan İndirim"
       ],
       "link": "https://www.boyner.com.tr/",
       "ilkGorulme": "2026-10-15",
-      "kontrol": "2026-12-14"
+      "kontrol": "2026-12-16"
     },
     {
       "baslik": "Beymen indirimi",
@@ -30,7 +29,7 @@
       ],
       "link": "https://www.beymen.com/",
       "ilkGorulme": "2026-11-05",
-      "kontrol": "2026-12-14"
+      "kontrol": "2026-12-16"
     },
     {
       "baslik": "Vakko indirimi",
@@ -47,7 +46,7 @@
       ],
       "link": "https://www.vakko.com/",
       "ilkGorulme": "2026-11-27",
-      "kontrol": "2026-12-14"
+      "kontrol": "2026-12-16"
     },
     {
       "baslik": "Ramsey indirimi",
@@ -64,7 +63,7 @@
       ],
       "link": "https://www.ramsey.com.tr/",
       "ilkGorulme": "2026-11-25",
-      "kontrol": "2026-12-14"
+      "kontrol": "2026-12-16"
     },
     {
       "baslik": "Sarar indirimi",
@@ -81,7 +80,7 @@
       ],
       "link": "https://www.sarar.com/",
       "ilkGorulme": "2026-10-15",
-      "kontrol": "2026-12-14"
+      "kontrol": "2026-12-16"
     },
     {
       "baslik": "Occasion indirimi",
@@ -98,7 +97,7 @@
       ],
       "link": "https://www.occasion.com.tr/son-firsat-urunleri/",
       "ilkGorulme": "2026-12-05",
-      "kontrol": "2026-12-14"
+      "kontrol": "2026-12-16"
     },
     {
       "baslik": "Columbia indirimi",
@@ -115,7 +114,7 @@
       ],
       "link": "https://www.columbia.com.tr/",
       "ilkGorulme": "2026-10-26",
-      "kontrol": "2026-12-14"
+      "kontrol": "2026-12-16"
     }
   ]
 }
