@@ -1,23 +1,25 @@
-# İndirim ajanı raporu — 13 Kasım 2026
+# İndirim ajanı raporu — 19 Aralık 2026
 
-## Eklenen / güncellenen
-- **Eklendi: AVVA Kasım Ayrıcalıkları** (1-30 Kasım, %30'a varan, online + uygulama). Oran avva.com.tr'de okundu; tarih İndigo (4 Kasım) haberinden: https://indigodergisi.com/2026/11/moda-kasim-indirimleri-2026/
-- **Güncellendi: LC Waikiki Bambaşka Cuma** (22-29 Kasım, %8-%70; erkekte XSIDE tişört %70, blazer/ceket %50). Kaynak İndigo moda haberi.
-- **Güncellendi: Mavi sezon indirimi** — mavi.com'da bugün okundu: 16 Eylül-29 Kasım, oran yazmıyor.
-- **Güncellendi: Amazon Gülümseten Kasım** — bitiş 30 Kasım'a çekildi (İndigo e-ticaret haberi, 4 Kasım); modada %25'e varan.
-- **Güncellendi: Hepsiburada Efsane Kasım** — kontrol tarihi; giyimdeki ek %15 (1-10 Kasım) bitti, not düzeltildi.
+## Eklenen
+Yeni kayıt yok: doğrulanabilir yeni kampanya bulunamadı.
 
-## Kontrol edilip atlananlar
-- **Doğrulanamadı (yalnızca sosyal medya takvimi, Yeni Bakış 2 Kasım; markalar teyit etmedi):** Zara 27-30 Kasım %20-50, Mango 20-30 Kasım %30-60, H&M/Bershka/Pull&Bear 21-30 Kasım, Mavi 21-30 Kasım %30-50, Nike 27-30 Kasım, Adidas 27-30 Kasım, Boyner 20-30 Kasım %20-40. Resmî duyuru yok; mevcut "Efsane Cuma / Black Friday" tahmini kaydı (27 Kasım) korundu.
-- **Erişilemedi:** hm.com (403), defacto.com.tr (403), boyner.com.tr (403), amazon.com.tr (503), zara.com (403). Trendyol/Beymen sayfaları kampanya bilgisi vermedi.
-- **Tarihsiz oran:** Koton, Colin's, Network, Altınyıldız, Kiğılı, Boyner "Olay Kasım" (Columbia %60'a, BOSS %45'e, Brooks Brothers %50'ye varan), Beymen — sayfalarda başlangıç/bitiş yok; Boyner, Beymen, Koton, Kiğılı, Sarar otomatik taramada zaten var.
-- **Kapsam dışı:** Altınyıldız "Efsane Yıldız Günleri" (saatlik %5 / 1 alana 1 bedava, uygulama bazlı), Tergan ve Desa 2. ürün indirimleri, APP15 / KSM20 kodlu teklifler, Converse öğrenci indirimi, AliExpress Big Sale (19 Kasım'da bitiyor, başlangıç doğrulanmadı).
-- **Bitenler:** 11.11 ve Trendyol Süper Alışveriş Günleri (6-11 Kasım) geçti; takvimden kendiliğinden düşer.
-- Sarar'da erkekte seçili ürünlerde %30 sarar.com'da görüldü ama tarih yok; otomatik tarama kapsıyor.
+## Güncellenen (kontrol 2026-12-19)
+- Kiğılı sepette %25 — kigili.com/pages/kampanya-bilgilendirme okundu: 27 Ekim 2026-4 Ocak 2027 geçerli.
+- Mavi sezon indirimi (ikinci dönem) — mavi.com/kampanyalar okundu: 10 Aralık 2026-16 Mart 2027, oran yazmıyor.
+- Inditex kış sezon sonu (tahmini) — marka açıklaması yok, haberler 25 Aralık-7 Ocak arasını beklenti olarak veriyor.
+- Hepsiburada Yılbaşı Pazarı (tahmini) — 2026 duyurusu bulunamadı; bulunan DHA haberi 17 Aralık 2025 tarihli.
+
+## Bakıp atlananlar
+- Sarar: sarar.com/kampanyalar bugün erkek %30 için tarih göstermedi (mevcut kayıttaki 31 Aralık bitişi önceki okumaya dayanıyor); kayıt değiştirilmedi, kontrol tarihi yenilenmedi.
+- Tergan "sepette %60 ek + 2. ürüne %50": tarih yok, seçili ürün; eklenmedi.
+- Columbia (%20'ye varan, tarih yok), Nike seri sonu (%17-29, tarih yok): tarihsiz olduğu için eklenmedi.
+- Koton: sayfada oran/tarih yok, yalnızca taksit.
+- Damat Tween, Kiğılı dışındaki marka sayfaları: Boyner, Mango, Hepsiburada, LC Waikiki, DeFacto: 403 (bot koruması), atlandı.
+- Altınyıldız, Network, Ramsey, Beymen kampanya sayfaları: 404.
+- Zara/Mango/H&M kış indirimi, Trendyol yılbaşı: yalnızca haber beklentisi, doğrulanamadı.
+- Tahmini "Hepsiburada Yılbaşı Pazarı" 2026: doğrulanamadı.
 
 ## Basiclink için paylaşım fikirleri
-1. **LC Waikiki Bambaşka Cuma (22-29 Kasım):** Düşük bütçeli erkek kombini için en erişilebilir kampanya; tişört %70, blazer %50 örnekleriyle "bütçeli ofis/okul kombini" olabilir. Tarih önceden belli, hatırlatma postu uygun.
-2. **Mavi sezon indirimi (29 Kasım'a kadar):** Mont, jean ve kazakta kombin; son günler yaklaştığı için "bitmeden" içeriği. Oran yazmadığı için fiyat karşılaştırmasıyla gösterilmeli.
-3. **AVVA %30'a varan (30 Kasım'a kadar):** Klasik gömlek/pantolon/ceket tamamlama kombini; fiyatı daha yüksek ama indirimle ulaşılabilir.
-
-- Not: tests/anasayfa.test.cjs 'pick post missing' testi temiz main'de de kırık (indirim verisiyle ilgisiz).
+1. Mavi erkek sezon indirimi (10 Aralık-16 Mart): uzun süreli, günlük kombinde jean/kazak için uygun; oran yazmadığı için "seçili ürünlerde indirim" diye paylaşılmalı.
+2. Damat Tween 1 al %30, 2 al %50 (31 Aralık'a kadar): yılbaşı kombini için net oranı olan, yıl sonunda biten bir kampanya.
+3. Kiğılı sepette %25 (4 Ocak'a kadar): polo/gömlek bazlı ucuz kombin için.
