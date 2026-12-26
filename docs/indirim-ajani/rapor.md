@@ -1,23 +1,19 @@
-# İndirim ajanı raporu — 13 Kasım 2026
+# İndirim ajanı raporu – 26 Aralık 2026
 
 ## Eklenen / güncellenen
-- **Eklendi: AVVA Kasım Ayrıcalıkları** (1-30 Kasım, %30'a varan, online + uygulama). Oran avva.com.tr'de okundu; tarih İndigo (4 Kasım) haberinden: https://indigodergisi.com/2026/11/moda-kasim-indirimleri-2026/
-- **Güncellendi: LC Waikiki Bambaşka Cuma** (22-29 Kasım, %8-%70; erkekte XSIDE tişört %70, blazer/ceket %50). Kaynak İndigo moda haberi.
-- **Güncellendi: Mavi sezon indirimi** — mavi.com'da bugün okundu: 16 Eylül-29 Kasım, oran yazmıyor.
-- **Güncellendi: Amazon Gülümseten Kasım** — bitiş 30 Kasım'a çekildi (İndigo e-ticaret haberi, 4 Kasım); modada %25'e varan.
-- **Güncellendi: Hepsiburada Efsane Kasım** — kontrol tarihi; giyimdeki ek %15 (1-10 Kasım) bitti, not düzeltildi.
+- **Güncellendi:** Inditex kış sezon sonu indirimi (tahmini, 4 Ocak 2027). Yalnızca kontrol tarihi ve not güncellendi. Tarih ve oran değişmedi, çünkü yeni kaynak resmi değil.
+- Yeni giriş eklenmedi.
 
-## Kontrol edilip atlananlar
-- **Doğrulanamadı (yalnızca sosyal medya takvimi, Yeni Bakış 2 Kasım; markalar teyit etmedi):** Zara 27-30 Kasım %20-50, Mango 20-30 Kasım %30-60, H&M/Bershka/Pull&Bear 21-30 Kasım, Mavi 21-30 Kasım %30-50, Nike 27-30 Kasım, Adidas 27-30 Kasım, Boyner 20-30 Kasım %20-40. Resmî duyuru yok; mevcut "Efsane Cuma / Black Friday" tahmini kaydı (27 Kasım) korundu.
-- **Erişilemedi:** hm.com (403), defacto.com.tr (403), boyner.com.tr (403), amazon.com.tr (503), zara.com (403). Trendyol/Beymen sayfaları kampanya bilgisi vermedi.
-- **Tarihsiz oran:** Koton, Colin's, Network, Altınyıldız, Kiğılı, Boyner "Olay Kasım" (Columbia %60'a, BOSS %45'e, Brooks Brothers %50'ye varan), Beymen — sayfalarda başlangıç/bitiş yok; Boyner, Beymen, Koton, Kiğılı, Sarar otomatik taramada zaten var.
-- **Kapsam dışı:** Altınyıldız "Efsane Yıldız Günleri" (saatlik %5 / 1 alana 1 bedava, uygulama bazlı), Tergan ve Desa 2. ürün indirimleri, APP15 / KSM20 kodlu teklifler, Converse öğrenci indirimi, AliExpress Big Sale (19 Kasım'da bitiyor, başlangıç doğrulanmadı).
-- **Bitenler:** 11.11 ve Trendyol Süper Alışveriş Günleri (6-11 Kasım) geçti; takvimden kendiliğinden düşer.
-- Sarar'da erkekte seçili ürünlerde %30 sarar.com'da görüldü ama tarih yok; otomatik tarama kapsıyor.
+## Baktım ama eklemedim
+- **Zara/Inditex tarihi:** Yeni İzmir (23 Aralık) "paylaşılan takvime" dayanarak Zara, Bershka, Pull&Bear, Massimo Dutti, Stradivarius ve Oysho için online 1 Ocak, mağaza 2 Ocak yazıyor. Oran yok, marka açıklaması yok. Milli Gazete (4 Aralık) 25 Aralık-7 Ocak aralığını tahmin ediyor. Doğrulanamadı.
+- **Mango:** Aynı haber online 24 Aralık, mağaza 25 Aralık diyor. shop.mango.com 403 verdi, markadan doğrulama yok. Doğrulanamadı.
+- **Erişilemeyen siteler:** zara.com, hm.com, defacto.com.tr, mango.com (403); turkgun.com (403); Koton'un indirim sayfası (404).
+- **Sayfada oran var ama tarih yok:** Sarar (erkekte %30, Robin Yayla %50), Columbia (outlet %60, sepette %20'ye varan), Koton (erkek indirim "50'ye varan" sadece URL'den), Network ve Altınyıldız (bannerlarda "Net %50"; kapsam ve tarih belli değil), Nike TR Seri Sonu (görünen ürünlerde yaklaşık %17-29, tarih yok). Bunların bir kısmı otomatik taramada zaten var ve tarihsiz olduğu için elle eklenmedi.
+- **Beymen Club ve benzeri "2 ve üzeri ürüne" indirimleri:** üyelik/sepet koşulu var, eklenmedi.
+- **Timberland:** sitede indirim bilgisi yok.
+- **Mynet 24 Aralık fırsat listesi:** sponsorlu içerik. Bitiş tarihi ve kesin oran yok.
 
 ## Basiclink için paylaşım fikirleri
-1. **LC Waikiki Bambaşka Cuma (22-29 Kasım):** Düşük bütçeli erkek kombini için en erişilebilir kampanya; tişört %70, blazer %50 örnekleriyle "bütçeli ofis/okul kombini" olabilir. Tarih önceden belli, hatırlatma postu uygun.
-2. **Mavi sezon indirimi (29 Kasım'a kadar):** Mont, jean ve kazakta kombin; son günler yaklaştığı için "bitmeden" içeriği. Oran yazmadığı için fiyat karşılaştırmasıyla gösterilmeli.
-3. **AVVA %30'a varan (30 Kasım'a kadar):** Klasik gömlek/pantolon/ceket tamamlama kombini; fiyatı daha yüksek ama indirimle ulaşılabilir.
-
-- Not: tests/anasayfa.test.cjs 'pick post missing' testi temiz main'de de kırık (indirim verisiyle ilgisiz).
+1. **Damat Tween "1 al %30, 2 al %50" (31 Aralık'a kadar):** Net bitiş tarihi var, iki parçayla kombin yapmaya uygun.
+2. **Kiğılı sepette %25 (4 Ocak'a kadar) ve 2'li polo seti 699 TL:** Uygun fiyatlı akıllı-günlük kombin için somut fiyat var.
+3. **Inditex kış indirimi (tarih duyurulunca):** Tarih netleşince "indirim başlamadan hazırlık listesi" paylaşımı yapılabilir.
