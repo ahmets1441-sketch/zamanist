@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2026-12-30",
+  "guncelleme": "2026-12-31",
   "kampanyalar": [
     {
       "baslik": "Boyner indirimi",
@@ -16,7 +16,7 @@
       ],
       "link": "https://www.boyner.com.tr/",
       "ilkGorulme": "2026-10-15",
-      "kontrol": "2026-12-30"
+      "kontrol": "2026-12-31"
     },
     {
       "baslik": "Beymen indirimi",
@@ -33,7 +33,7 @@
       ],
       "link": "https://www.beymen.com/",
       "ilkGorulme": "2026-11-05",
-      "kontrol": "2026-12-30"
+      "kontrol": "2026-12-31"
     },
     {
       "baslik": "Vakko indirimi",
@@ -42,15 +42,13 @@
         "Vakko"
       ],
       "kategori": "giyim",
-      "oran": "%40'a varan",
+      "oran": "%20",
       "ornekler": [
-        "Eldiven YILBAŞI KATALOĞU %40'A VARAN İNDİRİM",
-        "EYEWEAR YILBAŞI KATALOĞU %40'A VARAN İNDİRİM",
-        "Ayakkabı Çanta Monogram %40'A VARAN İNDİRİM"
+        "SEÇİLİ KOZMETİK ÜRÜNLERİNDE %20 İNDİRİM"
       ],
       "link": "https://www.vakko.com/",
       "ilkGorulme": "2026-11-27",
-      "kontrol": "2026-12-30"
+      "kontrol": "2026-12-31"
     },
     {
       "baslik": "Ramsey indirimi",
@@ -67,7 +65,7 @@
       ],
       "link": "https://www.ramsey.com.tr/",
       "ilkGorulme": "2026-11-25",
-      "kontrol": "2026-12-30"
+      "kontrol": "2026-12-31"
     },
     {
       "baslik": "Kiğılı indirimi",
@@ -84,7 +82,7 @@
       ],
       "link": "https://www.kigili.com/",
       "ilkGorulme": "2026-12-16",
-      "kontrol": "2026-12-30"
+      "kontrol": "2026-12-31"
     },
     {
       "baslik": "Sarar indirimi",
@@ -101,7 +99,7 @@
       ],
       "link": "https://www.sarar.com/",
       "ilkGorulme": "2026-10-15",
-      "kontrol": "2026-12-30"
+      "kontrol": "2026-12-31"
     },
     {
       "baslik": "Occasion indirimi",
@@ -113,12 +111,12 @@
       "oran": "%60'a varan",
       "ornekler": [
         "TL Sepette %60 İndirim",
-        "TL Sepette %55 İndirim",
+        "Düşük Fiyatı Sepette %55 İndirim",
         "TL Sepette %40 İndirim"
       ],
       "link": "https://www.occasion.com.tr/son-firsat-urunleri/",
       "ilkGorulme": "2026-12-05",
-      "kontrol": "2026-12-30"
+      "kontrol": "2026-12-31"
     },
     {
       "baslik": "Columbia indirimi",
@@ -135,7 +133,7 @@
       ],
       "link": "https://www.columbia.com.tr/",
       "ilkGorulme": "2026-10-26",
-      "kontrol": "2026-12-30"
+      "kontrol": "2026-12-31"
     },
     {
       "baslik": "Lacoste indirimi",
@@ -146,13 +144,13 @@
       "kategori": "giyim",
       "oran": "%25",
       "ornekler": [
-        "Devamını görün NET %25 İNDİRİM",
+        "Aksesuar Modelleri NET %25 İNDİRİM",
         "Erkek Kadın NET %25 İNDİRİM",
         "%25 İndirim"
       ],
       "link": "https://www.lacoste.com.tr/",
       "ilkGorulme": "2026-12-18",
-      "kontrol": "2026-12-30"
+      "kontrol": "2026-12-31"
     }
   ]
 }
