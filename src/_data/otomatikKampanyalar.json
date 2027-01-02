@@ -1,5 +1,5 @@
 {
-  "guncelleme": "2027-01-01",
+  "guncelleme": "2027-01-02",
   "kampanyalar": [
     {
       "baslik": "Boyner indirimi",
@@ -16,7 +16,7 @@
       ],
       "link": "https://www.boyner.com.tr/",
       "ilkGorulme": "2026-10-15",
-      "kontrol": "2027-01-01"
+      "kontrol": "2027-01-02"
     },
     {
       "baslik": "Beymen indirimi",
@@ -32,7 +32,7 @@
       ],
       "link": "https://www.beymen.com/",
       "ilkGorulme": "2026-11-05",
-      "kontrol": "2027-01-01"
+      "kontrol": "2027-01-02"
     },
     {
       "baslik": "Ramsey indirimi",
@@ -49,7 +49,7 @@
       ],
       "link": "https://www.ramsey.com.tr/",
       "ilkGorulme": "2026-11-25",
-      "kontrol": "2027-01-01"
+      "kontrol": "2027-01-02"
     },
     {
       "baslik": "Kiğılı indirimi",
@@ -66,7 +66,7 @@
       ],
       "link": "https://www.kigili.com/",
       "ilkGorulme": "2026-12-16",
-      "kontrol": "2027-01-01"
+      "kontrol": "2027-01-02"
     },
     {
       "baslik": "Sarar indirimi",
@@ -83,7 +83,7 @@
       ],
       "link": "https://www.sarar.com/",
       "ilkGorulme": "2026-10-15",
-      "kontrol": "2027-01-01"
+      "kontrol": "2027-01-02"
     },
     {
       "baslik": "Occasion indirimi",
@@ -100,7 +100,7 @@
       ],
       "link": "https://www.occasion.com.tr/son-firsat-urunleri/",
       "ilkGorulme": "2026-12-05",
-      "kontrol": "2027-01-01"
+      "kontrol": "2027-01-02"
     },
     {
       "baslik": "Columbia indirimi",
@@ -117,7 +117,7 @@
       ],
       "link": "https://www.columbia.com.tr/",
       "ilkGorulme": "2026-10-26",
-      "kontrol": "2027-01-01"
+      "kontrol": "2027-01-02"
     },
     {
       "baslik": "Lacoste indirimi",
@@ -134,7 +134,7 @@
       ],
       "link": "https://www.lacoste.com.tr/",
       "ilkGorulme": "2026-12-18",
-      "kontrol": "2027-01-01"
+      "kontrol": "2027-01-02"
     }
   ]
 }
