@@ -1,23 +1,22 @@
-# İndirim ajanı raporu — 13 Kasım 2026
+# İndirim ajanı raporu — 2 Ocak 2027
 
-## Eklenen / güncellenen
-- **Eklendi: AVVA Kasım Ayrıcalıkları** (1-30 Kasım, %30'a varan, online + uygulama). Oran avva.com.tr'de okundu; tarih İndigo (4 Kasım) haberinden: https://indigodergisi.com/2026/11/moda-kasim-indirimleri-2026/
-- **Güncellendi: LC Waikiki Bambaşka Cuma** (22-29 Kasım, %8-%70; erkekte XSIDE tişört %70, blazer/ceket %50). Kaynak İndigo moda haberi.
-- **Güncellendi: Mavi sezon indirimi** — mavi.com'da bugün okundu: 16 Eylül-29 Kasım, oran yazmıyor.
-- **Güncellendi: Amazon Gülümseten Kasım** — bitiş 30 Kasım'a çekildi (İndigo e-ticaret haberi, 4 Kasım); modada %25'e varan.
-- **Güncellendi: Hepsiburada Efsane Kasım** — kontrol tarihi; giyimdeki ek %15 (1-10 Kasım) bitti, not düzeltildi.
+## Eklenen
+Yok. Doğrulanabilir yeni, tarihli bir kampanya bulunamadı.
 
-## Kontrol edilip atlananlar
-- **Doğrulanamadı (yalnızca sosyal medya takvimi, Yeni Bakış 2 Kasım; markalar teyit etmedi):** Zara 27-30 Kasım %20-50, Mango 20-30 Kasım %30-60, H&M/Bershka/Pull&Bear 21-30 Kasım, Mavi 21-30 Kasım %30-50, Nike 27-30 Kasım, Adidas 27-30 Kasım, Boyner 20-30 Kasım %20-40. Resmî duyuru yok; mevcut "Efsane Cuma / Black Friday" tahmini kaydı (27 Kasım) korundu.
-- **Erişilemedi:** hm.com (403), defacto.com.tr (403), boyner.com.tr (403), amazon.com.tr (503), zara.com (403). Trendyol/Beymen sayfaları kampanya bilgisi vermedi.
-- **Tarihsiz oran:** Koton, Colin's, Network, Altınyıldız, Kiğılı, Boyner "Olay Kasım" (Columbia %60'a, BOSS %45'e, Brooks Brothers %50'ye varan), Beymen — sayfalarda başlangıç/bitiş yok; Boyner, Beymen, Koton, Kiğılı, Sarar otomatik taramada zaten var.
-- **Kapsam dışı:** Altınyıldız "Efsane Yıldız Günleri" (saatlik %5 / 1 alana 1 bedava, uygulama bazlı), Tergan ve Desa 2. ürün indirimleri, APP15 / KSM20 kodlu teklifler, Converse öğrenci indirimi, AliExpress Big Sale (19 Kasım'da bitiyor, başlangıç doğrulanmadı).
-- **Bitenler:** 11.11 ve Trendyol Süper Alışveriş Günleri (6-11 Kasım) geçti; takvimden kendiliğinden düşer.
-- Sarar'da erkekte seçili ürünlerde %30 sarar.com'da görüldü ama tarih yok; otomatik tarama kapsıyor.
+## Güncellenen (kontrol: 2027-01-02)
+- **Mavi Sonbahar-Kış sezon indirimi (ikinci dönem):** mavi.com/kampanyalar'dan okundu, 10 Aralık 2026-16 Mart 2027 geçerli, oran yok.
+- **Sarar seçili erkek %30:** sarar.com/kampanyalar'dan okundu, sürüyor (tarih yok).
+- **Kiğılı sepette %25:** kigili.com/pages/kampanya-bilgilendirme'den okundu; 31 Aralık-5 Ocak, ekstra %30 ve 2'li polo seti 31 Ocak'a kadar.
+- **Inditex kış sezon sonu (tahmini):** Milli Gazete (30 Aralık) online 1 Ocak, mağaza 2 Ocak'ı resmi duyuru saymıyor; Bershka'nın 1 Ocak 19.00-1 Mart iddiası ikinci elden. Tarih değişmedi.
+- **Hepsiburada Yılbaşı Pazarı:** 2026 duyurusu doğrulanamadı, değişiklik yok.
+
+## Atlananlar
+- zara.com, bershka.com, hm.com, lcw.com: 403, okunamadı.
+- Koton (%30-50 görseli), Altınyıldız (Yeni Yıl Fırsatları), Network (seçili %45), Columbia (%30/%60 outlet): sayfada tarih yok, eklenmedi.
+- Damat Tween: kampanya 31 Aralık'ta bitti, sayfada Ocak kampanyası yok.
+- Hepsiburada/Trendyol Ocak 2027, Nike/Adidas/Skechers/New Balance: arama özetlerinde doğrulanabilir 2027 duyurusu yok (doğrulanamadı).
 
 ## Basiclink için paylaşım fikirleri
-1. **LC Waikiki Bambaşka Cuma (22-29 Kasım):** Düşük bütçeli erkek kombini için en erişilebilir kampanya; tişört %70, blazer %50 örnekleriyle "bütçeli ofis/okul kombini" olabilir. Tarih önceden belli, hatırlatma postu uygun.
-2. **Mavi sezon indirimi (29 Kasım'a kadar):** Mont, jean ve kazakta kombin; son günler yaklaştığı için "bitmeden" içeriği. Oran yazmadığı için fiyat karşılaştırmasıyla gösterilmeli.
-3. **AVVA %30'a varan (30 Kasım'a kadar):** Klasik gömlek/pantolon/ceket tamamlama kombini; fiyatı daha yüksek ama indirimle ulaşılabilir.
-
-- Not: tests/anasayfa.test.cjs 'pick post missing' testi temiz main'de de kırık (indirim verisiyle ilgisiz).
+1. **Inditex kış indirimi başladığında** (resmi tarih netleşince): en çok aranan konu, erkek temel parçalar için uygun.
+2. **Kiğılı 2'li polo tişört seti 699 TL** (31 Ocak'a kadar): kombin başına fiyatı düşük, tek bir net fiyat var.
+3. **Sarar seçili erkek %30:** denim ve tişörtle uygun fiyatlı kombin.
